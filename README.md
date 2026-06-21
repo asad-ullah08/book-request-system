@@ -139,7 +139,7 @@ book-request-system/
 │ └── book_request_system.sql # Full database dump
 ├── index.php # Redirects to user login
 ├── logout.php # Destroys session completely
-└── README.md # This file
+└── README.md 
 
 ---
 
