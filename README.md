@@ -56,7 +56,7 @@ You will be redirected to the User Login page automatically.
 
 ---
 
-## Default Login Credentials
+##  Login Credentials
 
 ### Super Admin
 
